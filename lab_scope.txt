@@ -1,0 +1,11 @@
+# Inventory Authorized Lab
+
+Project=> Cyber Security Internship
+Purpose =>To create an inventory of fictional security alerts.
+Lab Scope=> Three fictional computers: LAB-01, LAB-02 and LAB-03.
+
+**Input Data:** 24 security alert records.
+
+**Environment:** Authorized simulated lab only.
+
+**Security:** No real accounts, personal information or production systems accessed.

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records expected,24 record found,PASS ,
+T02,Missing or empty input,Missing Assets detacted,Blank asset detected,PASS,
+T03,Constraint violation,Invalid Severity rejected,Urgent REJECTED,PASS,
